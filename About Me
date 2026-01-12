@@ -1,0 +1,14 @@
+Snake Game is one of the oldest and most iconic games, 
+famously played on early Nokia phones. It's a simple yet addictive game 
+where the player controls a snake that grows longer each time it eats a point. 
+Rules of the game are as follows:
+
+1. Size of the snake during the start of the game
+2. The size of the snake increases by taking points
+3. If the snake touches its own body game is over
+
+So, we can create a snake game using c language, using knowledge of C like a switch case, if-else, etc. Let us check the Functionality of the Snake Game is mentioned below:
+
+1. Draw the game
+2. Play the game
+3. Get score
